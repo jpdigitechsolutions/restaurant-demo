@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Explore the Ember & Tandoor restaurant concept, Indian flavours, menus and table reservation demo designed by JP DigiTech Solutions.">
+<title>Ember & Tandoor — Indian Kitchen & Grill</title>
+<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header" id="top">
+ <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✺</span><span>EMBER <i>&</i> TANDOOR<small>INDIAN KITCHEN & GRILL</small></span></a>
+ <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+ <nav id="nav" aria-label="Main navigation"><a href="#menu">Our menu</a><a href="#story">Our story</a><a href="#visit">Visit us</a></nav>
+ <button class="button header-book" data-reserve>Book a table</button>
+</header>
+<main id="main">
+ <section class="hero">
+   <div class="hero-content"><span class="eyebrow"><span></span> AN INDIAN KITCHEN WITH SOUL</span>
+    <h1>Good food.<br> <em>Great company.</em></h1>
+    <p>From the glow of the tandoor to the warmth of your table. Discover vibrant Indian flavours, fresh ingredients and moments worth sharing.</p>
+    <div class="actions"><a class="button" href="#menu">Explore the menu</a><button class="button outline" data-reserve>Reserve a table</button></div>
+    <div class="hero-detail"><span class="dot"></span> Lunch & dinner <span class="sep"></span> Family dining <span class="sep"></span> Made to share</div>
+   </div>
+   <div class="hero-caption"><span>FIRED WITH TRADITION</span><i>Served with heart.</i></div>
+ </section>
+ <section class="details" aria-label="Restaurant information"><div><span class="info-icon">◷</span><div><small>OPEN DAILY</small><strong>12 noon – 11 pm</strong></div></div><div><span class="info-icon">⌖</span><div><small>THE NEIGHBOURHOOD</small><strong>Pune, Maharashtra</strong></div></div><div><span class="info-icon">✦</span><div><small>THE EXPERIENCE</small><strong>Indian & tandoori dining</strong></div></div><a href="#visit" class="details-link">Plan your visit</a></section>
+ <section class="menu section" id="menu">
+  <div class="section-top"><div><span class="eyebrow"><span></span> FROM OUR KITCHEN</span><h2>Find your <em>favourite.</em></h2></div><p>Handpicked dishes inspired by India's rich culinary heritage, from smoky tandoori starters to comforting classics.</p></div>
+  <div class="tabs" role="group" aria-label="Filter menu"><button class="active" data-category="all" aria-pressed="true">All dishes</button><button data-category="starters" aria-pressed="false">Starters</button><button data-category="mains" aria-pressed="false">Main course</button><button data-category="rice" aria-pressed="false">Rice & breads</button><button data-category="desserts" aria-pressed="false">Desserts</button></div>
+  <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+  <p class="menu-note">Illustrative menu and prices. Please confirm ingredients or allergens with restaurant staff when ordering.</p>
+ </section>
+ <section class="story" id="story"><div class="story-photo" role="img" aria-label="Warmly lit contemporary Indian restaurant with wooden tables"></div><div class="story-content"><span class="eyebrow"><span></span> OUR PHILOSOPHY</span><h2>A seat at<br><em>our table.</em></h2><p>We believe a memorable meal is more than what’s on the plate. It’s the aroma from the kitchen, the conversations over dinner and the joy of returning for your favourite dish.</p><p>Our menu is inspired by fire, spice and the pleasure of sharing Indian food with the people you love.</p><button class="button" data-reserve>Join us for dinner</button></div></section>
+ <section class="visit section" id="visit"><div class="visit-copy"><span class="eyebrow"><span></span> COME ON IN</span><h2>Make it<br><em>a date.</em></h2><p>Planning dinner for two or a celebration with the whole family? Choose your preferred date and time to preview the reservation journey.</p><dl><div><dt>Dining hours</dt><dd>Every day, 12:00 pm – 11:00 pm</dd></div><div><dt>Location</dt><dd>Pune, Maharashtra · demo location</dd></div><div><dt>Reservations</dt><dd>For a casual meal or a special occasion</dd></div></dl><button class="button" data-reserve>Reserve your table</button></div><div class="visit-art"><div class="seal"><span>EMBER & TANDOOR</span><b>✺</b><em>Gather.<br> Eat. Enjoy.</em><span>INDIAN KITCHEN & GRILL</span></div></div></section>
+</main>
+<footer><div class="footer-main"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✺</span><span>EMBER <i>&</i> TANDOOR<small>INDIAN KITCHEN & GRILL</small></span></a><p>Made for sharing. Remembered for flavour.</p><nav aria-label="Footer"><a href="#menu">Menu</a><a href="#story">Story</a><a href="#visit">Visit</a><button data-reserve>Book a table</button></nav></div><div class="footer-bottom"><span>Fictional restaurant concept · Reservations are simulated.</span><a href="https://jpdigitechsolutions.com/" target="_blank" rel="noopener">Designed by JP DigiTech Solutions</a></div></footer>
+<dialog id="reserve-dialog" aria-labelledby="reserve-title">
+  <div class="dialog-head"><div><span class="eyebrow"><span></span> RESERVATION PREVIEW</span><h2 id="reserve-title">Your table awaits.</h2></div><button class="close" aria-label="Close reservation" data-close>×</button></div>
+  <p>Choose your visit details. This demo does not send a real booking.</p>
+  <form id="reservation"><div class="field-grid"><label>Date<input type="date" name="date" required></label><label>Time<select name="time" required><option value="">Choose a time</option></select></label><label>Guests<select name="guests" required><option value="2">2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6 guests</option><option>7 guests</option><option>8 guests</option></select></label><label>Name<input name="name" placeholder="Your name" required maxlength="70" autocomplete="name"></label></div><button type="submit" class="button wide">Preview reservation</button></form>
+  <div id="confirmation" hidden role="status"><h3>Reservation preview ready</h3><p id="summary"></p><p>No booking has been sent and your details are not stored.</p><button class="button wide" data-close>Done</button></div>
+</dialog>
+</body></html>
